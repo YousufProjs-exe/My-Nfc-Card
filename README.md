@@ -18,7 +18,7 @@ These are the current design previews from EasyEDA and the Gerber files.
 
 ### Front Design
 
-![Front Design](./screenshots/front.png)
+![Front Design](./ss/front.png)
 
 ### Back Design
 
